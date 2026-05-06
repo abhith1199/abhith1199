@@ -48,11 +48,6 @@ To transition into the data analytics domain by combining technical skills, anal
 
 ---
 
-## 📈 GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=abhith1199&show_icons=true&theme=tokyonight)
-
----
 
 ## 🌱 Currently Exploring
 
